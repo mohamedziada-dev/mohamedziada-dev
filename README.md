@@ -54,7 +54,6 @@ A comprehensive management system designed to streamline student registration, c
 [View Code](https://github.com/mohamedziada-dev/University-Student-Affairs-System-V1)
 
 ---
-
 ## 📊 GitHub Statistics
 
 <p align="center">
@@ -69,7 +68,6 @@ A comprehensive management system designed to streamline student registration, c
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedziada-dev&theme=tokyo-night&hide_border=true"/>
 </p>
-
 ---
 
 ## 🤝 Connect With Me
