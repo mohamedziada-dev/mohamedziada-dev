@@ -54,21 +54,7 @@ A comprehensive management system designed to streamline student registration, c
 [View Code](https://github.com/mohamedziada-dev/University-Student-Affairs-System-V1)
 
 ---
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohamedziada-dev&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedziada-dev&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedziada-dev&theme=tokyo-night&hide_border=true"/>
-</p>
----
 
 ## 🤝 Connect With Me
 
