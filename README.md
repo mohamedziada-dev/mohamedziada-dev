@@ -1,5 +1,11 @@
 <div align="center">
+  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/github-contribution-grid-snake-dark.svg">
+  <img alt="snake" src="dist/github-contribution-grid-snake.svg">
+</picture>
 
+  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0f172a,50:6366f1,100:22d3ee&height=220&section=header&text=Mohamed%20Ziada&fontSize=56&fontColor=ffffff&animation=fadeIn&desc=Frontend%20%26%20React%20Native%20Developer&descAlignY=62&descSize=20" width="100%" alt="Header" />
 
 <a href="https://git.io/typing-svg">
