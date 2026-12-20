@@ -6,8 +6,9 @@
 </picture>
 
   
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0f172a,50:6366f1,100:22d3ee&height=220&section=header&text=Mohamed%20Ziada&fontSize=56&fontColor=ffffff&animation=fadeIn&desc=Frontend%20%26%20React%20Native%20Developer&descAlignY=62&descSize=20" width="100%" alt="Header" />
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0f172a,50:6366f1,100:22d3ee&height=220&section=header&text=Mohamed%20Ziada&fontSize=56&fontColor=ffffff" width="100%" alt="Header" />
+</p>
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=640&lines=Frontend+Developer+%7C+3%2B+Years;Building+fast%2C+clean+web+%26+mobile+apps;React+%2F+Next.js+%2F+React+Native;Turning+designs+into+real+products" alt="Typing SVG" />
 </a>
