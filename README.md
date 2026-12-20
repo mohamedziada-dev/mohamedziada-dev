@@ -4,11 +4,11 @@
 
 <div align="center">
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6366f1,100:22d3ee&height=220&section=header&text=Mohamed%20Ziada&fontSize=56&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20.NET%20%26%20React%20Developer&descAlignY=59&descSize=19&descColor=e2e8f0"
-    width="100%"
-    alt="Mohamed Ziada - Full-Stack .NET & React Developer"
-  />
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6366f1,100:22d3ee&height=220&section=header&text=Mohamed%20Ziada&fontSize=56&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20.NET%20and%20React%20Developer&descAlignY=59&descSize=19"
+  width="100%"
+  alt="Mohamed Ziada - Full-Stack .NET and React Developer"
+/>
 
   <br />
 
