@@ -1,11 +1,5 @@
 <div align="center">
   
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dist/github-contribution-grid-snake-dark.svg">
-  <img alt="snake" src="dist/github-contribution-grid-snake.svg">
-</picture>
-
-  
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0f172a,50:6366f1,100:22d3ee&height=220&section=header&text=Mohamed%20Ziada&fontSize=56&fontColor=ffffff" width="100%" alt="Header" />
 </p>
@@ -68,6 +62,10 @@ I'm a **Frontend & React Native Developer** with 3+ years of experience building
 ---
 
 ## 📫 Let's Connect
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/github-contribution-grid-snake-dark.svg">
+  <img alt="snake" src="dist/github-contribution-grid-snake.svg">
+</picture>
 
 <p align="center">
   <a href="https://linkedin.com/in/mohamed-ziada-25091a388"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
